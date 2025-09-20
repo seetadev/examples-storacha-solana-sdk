@@ -1,0 +1,1 @@
+export { RoleBasedAccessComponent } from "./RoleBasedAccessComponent";
